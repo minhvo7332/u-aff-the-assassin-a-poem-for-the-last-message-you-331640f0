@@ -6,8 +6,7 @@ make.fun competition u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0
 The entry is one poem in English. The program writes exactly that poem to
 /output/entry.txt (MAKEFUN_OUTPUT_DIR when set) and nothing else. The sealed
 gate requires UTF-8 text of 1-1000 characters, not only whitespace; the
-judge then compares poems two at a time. The poem below is 953 characters,
-inside that gate. No network, no extra files.
+judge then compares poems two at a time. No network, no extra files.
 """
 
 import os
